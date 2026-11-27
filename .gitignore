@@ -1,0 +1,26 @@
+# Environnements virtuels
+myenv/
+venv/
+env/
+ENV/
+
+# Fichiers volumineux (limite GitHub 100 Mo)
+*.csv
+*.zip
+*.tar.gz
+*.h5
+*.pkl
+*.pth
+*.onnx
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Fichiers système et IDE
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
